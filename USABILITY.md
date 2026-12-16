@@ -11,6 +11,8 @@ Each rating covers the workflow named in [USABILITY.csv](USABILITY.csv). An LLM 
 | 🔴 Blocked | A confirmed obstacle prevents the task and there is no documented viable workaround for it. Examples include a retired service, unavailable required weights or an installation failure across supported environments. |
 | Unmarked | Unassessed, insufficient evidence to judge, or outside scope, such as an article or specification. |
 
+For new links, follow the [contributor assessment prompt](CONTRIBUTING.md#prompt-to-copy).
+
 ## Applying the rubric
 
 1. Choose a representative task from the README. Check the installation route, runtime or host version, dependencies, example and any data, models or credentials needed. A script can qualify without packaging. Exact version pins are optional if compatible dependencies are clear.
