@@ -12,6 +12,10 @@
 
 **How to use this repository:** if you know exactly what you are looking for (e.g. you have the paper name) you can `Control+F` to search for it in this page (or search in the raw markdown).
 
+[**Software usability**](USABILITY.md) · 🟢 Ready to try · 🟡 Extra steps or uncertainty · 🔴 Blocked
+
+An LLM reviewed setup instructions, dependencies, licences and maintenance for [25 projects](USABILITY.csv). We haven’t run the software. Unmarked projects are unrated.
+
 ## Contents
 * [Deep learning frameworks](https://github.com/satellite-image-deep-learning/software?tab=readme-ov-file#deep-learning-frameworks)
 * [Image dataset creation](https://github.com/satellite-image-deep-learning/software?tab=readme-ov-file#image-dataset-creation)
@@ -27,12 +31,12 @@
 * [Agents](https://github.com/satellite-image-deep-learning/software?tab=readme-ov-file#agents)
 
 # Deep learning frameworks
-* [TorchGeo](https://github.com/microsoft/torchgeo) -> PyTorch library providing datasets, samplers, transforms, and pre-trained models specific to geospatial data. 📺 YouTube: [TorchGeo with Caleb Robinson](https://youtu.be/ET8Hb_HqNJQ)
+* 🟢 [TorchGeo](https://github.com/microsoft/torchgeo) -> PyTorch library providing datasets, samplers, transforms, and pre-trained models specific to geospatial data. 📺 YouTube: [TorchGeo with Caleb Robinson](https://youtu.be/ET8Hb_HqNJQ)
 * [rastervision](https://rastervision.io/) -> An open source Python framework for building computer vision models on aerial, satellite, and other large imagery sets. 📺 YouTube: [Raster Vision with Adeel Hassan](https://youtu.be/hH59fQ-HhZg)
-* [rslearn](https://github.com/allenai/rslearn) -> from Allenai, a tool for developing remote sensing datasets and models.
-* [jeo](https://github.com/google-deepmind/jeo) -> Jax model training lib for Earth Observation, by Deepmind
+* 🟢 [rslearn](https://github.com/allenai/rslearn) -> from Allenai, a tool for developing remote sensing datasets and models.
+* 🟢 [jeo](https://github.com/google-deepmind/jeo) -> Jax model training lib for Earth Observation, by Deepmind
 * [segmentation_gym](https://github.com/Doodleverse/segmentation_gym) -> A neural gym for training deep learning models to carry out geoscientific image segmentation, uses keras. 📺 YouTube: [Satellite image segmentation using the Doodleverse segmentation gym with Dan Buscombe](https://youtu.be/0I1TOOGfdZ0)
-* [GeoDeep](https://github.com/uav4geo/GeoDeep) -> Free and open source library for AI object detection and semantic segmentation in geospatial rasters.
+* 🟢 [GeoDeep](https://github.com/uav4geo/GeoDeep) -> Free and open source library for AI object detection and semantic segmentation in geospatial rasters.
 * [sits](https://github.com/e-sensing/sits) -> Satellite image time series in R. 📺 YouTube: [Satellite image time series with Gilberto Camara](https://youtu.be/0_wt_m6DoyI)
 * [ConfigILM](https://github.com/lhackel-tub/ConfigILM) -> A configurable framework for Image-Language Models within pytorch with a focus on Visual Question Answering for Remote Sensing. 📺 YouTube: [AICube auf EO-Lab - ConfigILM Python-Bibliothek](https://www.youtube.com/watch?v=eKGmVtkJjF0)
 * [torchrs](https://github.com/isaaccorley/torchrs) -> PyTorch implementation of popular datasets and models in remote sensing
@@ -52,7 +56,7 @@
 * [chip-n-scale-queue-arranger by developmentseed](https://github.com/developmentseed/chip-n-scale-queue-arranger) -> an orchestration pipeline for running machine learning inference at scale. [Supports fastai models](https://github.com/developmentseed/fastai-serving)
 * [TorchSat](https://github.com/sshuair/torchsat) is an open-source deep learning framework for satellite imagery analysis based on PyTorch (no activity since June 2020)
 * [DeepNetsForEO](https://github.com/nshaud/DeepNetsForEO) -> Uses SegNET for working on remote sensing images using deep learning (no activity since 2019)
-* [RoboSat](https://github.com/mapbox/robosat) -> semantic segmentation on aerial and satellite imagery. Extracts features such as: buildings, parking lots, roads, water, clouds (no longer maintained)
+* 🟡 [RoboSat](https://github.com/mapbox/robosat) -> semantic segmentation on aerial and satellite imagery. Extracts features such as: buildings, parking lots, roads, water, clouds (no longer maintained) · *Current Docker image compatibility is unclear.*
 * [DeepOSM](https://github.com/trailbehind/DeepOSM) -> Train a deep learning net with OpenStreetMap features and satellite imagery (no activity since 2017)
 * [mapwith.ai](https://mapwith.ai/) -> AI assisted mapping of roads with OpenStreetMap. Part of [Open-Mapping-At-Facebook](https://github.com/facebookmicrosites/Open-Mapping-At-Facebook)
 * [terragpu](https://github.com/nasa-cisto-ai/terragpu) -> Python library to process and classify remote sensing imagery by means of GPUs and AI/ML
@@ -71,10 +75,10 @@
 # Image dataset creation
 Many datasets on kaggle & elsewhere have been created by screen-clipping Google Maps or browsing web portals. The tools below are to create datasets programatically
 * [MapTilesDownloader](https://github.com/AliFlux/MapTilesDownloader) -> A super easy to use map tiles downloader built using Python
-* [jimutmap](https://github.com/Jimut123/jimutmap) -> get enormous amount of high resolution satellite images from apple / google maps quickly through multi-threading
+* 🟡 [jimutmap](https://github.com/Jimut123/jimutmap) -> get enormous amount of high resolution satellite images from apple / google maps quickly through multi-threading · *Compatibility with current Chrome is unclear.*
 * [google-maps-downloader](https://github.com/yildirimcagatay34/google-maps-downloader) -> A short python script that downloads satellite imagery from Google Maps
 * [ExtractSatelliteImagesFromCSV](https://github.com/thewati/ExtractSatelliteImagesFromCSV) -> extract satellite images using a CSV file that contains latitude and longitude, uses mapbox
-* [sentinelsat](https://github.com/sentinelsat/sentinelsat) -> Search and download Copernicus Sentinel satellite images
+* 🔴 [sentinelsat](https://github.com/sentinelsat/sentinelsat) -> Search and download Copernicus Sentinel satellite images · *SciHub closed and CDSE downloads are unsupported.*
 * [SentinelDownloader](https://github.com/cordmaur/SentinelDownloader) -> a high level wrapper to the SentinelSat that provides an object oriented interface, asynchronous downloading, quickview & simpler searching methods
 * [GEES2Downloader](https://github.com/cordmaur/GEES2Downloader) -> Downloader for GEE S2 bands
 * [Sentinel-2 satellite tiles images downloader from Copernicus](https://github.com/flaviostutz/sentinelloader) -> Minimizes data download and combines multiple tiles to return a single area of interest
@@ -86,13 +90,13 @@ Many datasets on kaggle & elsewhere have been created by screen-clipping Google 
 * [landsat_ingestor](https://github.com/landsat-pds/landsat_ingestor) -> Scripts and other artifacts for landsat data ingestion into Amazon public hosting
 * [satpy](https://github.com/pytroll/satpy) -> a python library for reading and manipulating meteorological remote sensing data and writing it to various image and data file formats
 * [GIBS-Downloader](https://github.com/spaceml-org/GIBS-Downloader) -> a command-line tool which facilitates the downloading of NASA satellite imagery and offers different functionalities in order to prepare the images for training in a machine learning pipeline
-* [eodag](https://github.com/CS-SI/eodag) -> Earth Observation Data Access Gateway
+* 🟡 [eodag](https://github.com/CS-SI/eodag) -> Earth Observation Data Access Gateway · *Some downloads require provider credentials.*
 * [aereo](https://github.com/frandorr/aereo) -> A plugin-based satellite data extraction framework for producing grid-aligned, analysis-ready GeoTIFFs locally or on AWS Lambda
 * [pylandsat](https://github.com/yannforget/pylandsat) -> Search, download, and preprocess Landsat imagery
 * [landsatxplore](https://github.com/yannforget/landsatxplore) -> Search and download Landsat scenes from EarthExplorer
 * [OpenSarToolkit](https://github.com/ESA-PhiLab/OpenSarToolkit) -> High-level functionality for the inventory, download and pre-processing of Sentinel-1 data in the python language
 * [lsru](https://github.com/loicdtx/lsru) -> Query and Order Landsat Surface Reflectance data via ESPA
-* [eoreader](https://github.com/sertit/eoreader) -> Remote-sensing opensource python library reading optical and SAR sensors, loading and stacking bands, clouds, DEM and index in a sensor-agnostic way
+* 🟢 [eoreader](https://github.com/sertit/eoreader) -> Remote-sensing opensource python library reading optical and SAR sensors, loading and stacking bands, clouds, DEM and index in a sensor-agnostic way
 * [Export thumbnails from Earth Engine](https://gorelick.medium.com/fast-er-downloads-a2abd512aa26)
 * [deepsentinel-osm](https://github.com/Lkruitwagen/deepsentinel-osm) -> A repository to generate land cover labels from OpenStreetMap
 * [img2dataset](https://github.com/rom1504/img2dataset) -> Easily turn large sets of image urls to an image dataset. Can download, resize and package 100M urls in 20h on one machine
@@ -118,16 +122,16 @@ Many datasets on kaggle & elsewhere have been created by screen-clipping Google 
 
 # Image chipping/tiling & merging predictions
 Due to the large size of raw images, it is often necessary to chip or tile them into smaller patches before annotation and training. Similarly, models typically make predictions on these smaller patches, and it is essential to merge these predictions to reconstruct the full-sized image accurately.
-* [image_slicer](https://github.com/samdobson/image_slicer) -> Split images into tiles. Join the tiles back together
+* 🟢 [image_slicer](https://github.com/samdobson/image_slicer) -> Split images into tiles. Join the tiles back together
 * [tiler by nuno-faria](https://github.com/nuno-faria/tiler) -> split images into tiles and merge tiles into a large image
-* [tiler by the-lay](https://github.com/the-lay/tiler) -> N-dimensional NumPy array tiling and merging with overlapping, padding and tapering
-* [xbatcher](https://github.com/pangeo-data/xbatcher) -> Xbatcher is a small library for iterating xarray DataArrays in batches. The goal is to make it easy to feed xarray datasets to machine learning libraries such as Keras
+* 🟢 [tiler by the-lay](https://github.com/the-lay/tiler) -> N-dimensional NumPy array tiling and merging with overlapping, padding and tapering
+* 🟡 [xbatcher](https://github.com/pangeo-data/xbatcher) -> Xbatcher is a small library for iterating xarray DataArrays in batches. The goal is to make it easy to feed xarray datasets to machine learning libraries such as Keras · *Cached batches fail current Zarr tests.*
 * [GeoTagged_ImageChip](https://github.com/Hejarshahabi/GeoTagged_ImageChip) -> A simple script to create geo tagged image chips from high resolution RS iamges for training deep learning models such as Unet
 * [geotiff-crop-dataset](https://github.com/tayden/geotiff-crop-dataset) -> A Pytorch Dataloader for tif image files that dynamically crops the image
 * [Train-Test-Validation-Dataset-Generation](https://github.com/salarghaffarian/Train-Test-Validation-Dataset-Generation) ->  app to crop images and create small patches of a large image e.g. Satellite/Aerial Images, which will then be used for training and testing Deep Learning models specifically semantic segmentation models
 * [satproc](https://github.com/dymaxionlabs/satproc) -> Python library and CLI tools for processing geospatial imagery for ML
 * [Sliding Window](https://github.com/adamrehn/slidingwindow) ->  break large images into a series of smaller chunks
-* [patchify](https://github.com/dovahcrow/patchify.py) -> A library that helps you split image into small, overlappable patches, and merge patches into original image
+* 🟡 [patchify](https://github.com/dovahcrow/patchify.py) -> A library that helps you split image into small, overlappable patches, and merge patches into original image · *Requires NumPy 1.x.*
 * [split-rs-data](https://github.com/Youssef-Harby/split-rs-data) -> Divide remote sensing images and their labels into data sets of specified size
 * [image-reconstructor-patches](https://github.com/marijavella/image-reconstructor-patches) -> Reconstruct Image from Patches with a Variable Stride
 * [rpc_cropper](https://github.com/carlodef/rpc_cropper) -> A small standalone tool to crop satellite images and their RPC
@@ -153,7 +157,7 @@ Due to the large size of raw images, it is often necessary to chip or tile them 
 * [Pillow is the Python Imaging Library](https://pillow.readthedocs.io/en/stable/) -> this will be your go-to package for image manipulation in python
 * [opencv-python](https://github.com/opencv/opencv-python) is pre-built CPU-only OpenCV packages for Python
 * [kornia](https://github.com/kornia/kornia) is a differentiable computer vision library for PyTorch, like openCV but on the GPU. Perform image transformations, epipolar geometry, depth estimation, and low-level image processing such as filtering and edge detection that operate directly on tensors.
-* [tifffile](https://github.com/cgohlke/tifffile) -> Read and write TIFF files
+* 🟢 [tifffile](https://github.com/cgohlke/tifffile) -> Read and write TIFF files
 * [xtiff](https://github.com/BodenmillerGroup/xtiff) -> A small Python 3 library for writing multi-channel TIFF stacks
 * [geotiff](https://github.com/Open-Source-Agriculture/geotiff) -> A noGDAL tool for reading and writing geotiff files
 * [geolabel-maker](https://github.com/makinacorpus/geolabel-maker) -> combine satellite or aerial imagery with vector spatial data to create your own ground-truth dataset in the COCO format for deep-learning models
@@ -222,7 +226,7 @@ The STAC specification provides a common metadata specification, API, and catalo
 * [stacframes](https://github.com/azavea/stacframes) -> A Python library for working with STAC Catalogs via Pandas DataFrames
 * [sat-api-pg](https://github.com/developmentseed/sat-api-pg) -> A Postgres backed STAC API
 * [stactools](https://github.com/stac-utils/stactools) -> Command line utility and Python library for STAC
-* [pystac](https://github.com/stac-utils/pystac) -> Python library for working with any STAC Catalog
+* 🟢 [pystac](https://github.com/stac-utils/pystac) -> Python library for working with any STAC Catalog
 * [STAC Examples for Nightlights data](https://github.com/developmentseed/nightlights_stac_examples) -> minimal example STAC implementation for the [Light Every Night](https://registry.opendata.aws/wb-light-every-night/) dataset of all VIIRS DNB and DMSP-OLS nighttime satellite data
 * [stackstac](https://github.com/gjoseph92/stackstac) -> Turn a STAC catalog into a dask-based xarray
 * [stac-fastapi](https://github.com/stac-utils/stac-fastapi) -> STAC API implementation with FastAPI
@@ -252,7 +256,7 @@ The STAC specification provides a common metadata specification, API, and catalo
 
 # OpenStreetMap
 [OpenStreetMap](https://www.openstreetmap.org/) (OSM) is a map of the world, created by people like you and free to use under an open license. Quite a few publications use OSM data for annotations & ground truth. Note that the data is created by volunteers and the quality can be variable
-* [osmnx](https://github.com/gboeing/osmnx) -> Retrieve, model, analyze, and visualize data from OpenStreetMap
+* 🟢 [osmnx](https://github.com/gboeing/osmnx) -> Retrieve, model, analyze, and visualize data from OpenStreetMap
 * [osm-rasterizer](https://github.com/ancazugo/osm-rasterizer) -> Convert OpenStreetMap or OpenHistoricalMap vector features into single-layer categorical or multi-band GeoTIFF rasters using configurable tags, bounds, and resolution.
 * [ohsome2label](https://github.com/GIScience/ohsome2label) -> Historical OpenStreetMap Objects to Machine Learning Training Samples
 * [Label Maker](https://github.com/developmentseed/label-maker) -> downloads OpenStreetMap QA Tile information and satellite imagery tiles and saves them as an `.npz` file for use in machine learning training. This should be used instead of the deprecated [skynet-data](https://github.com/developmentseed/skynet-data)
@@ -276,11 +280,11 @@ The STAC specification provides a common metadata specification, API, and catalo
 * [Python scripting](https://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook/intro.html#scripting-in-the-python-console)
 * [DeepLearningTools plugin](https://plugins.qgis.org/plugins/DeepLearningTools/) -> aid training Deep Learning Models
 * [Mapflow.ai plugin](https://www.gislounge.com/run-ai-mapping-in-qgis-over-high-resolution-satellite-imagery/) -> various models to extract building footprints etc from Maxar imagery
-* [dzetsaka plugin](https://github.com/nkarasiak/dzetsaka) -> classify different kind of vegetation
-* [Coregistration-Qgis-processing](https://github.com/SMByC/Coregistration-Qgis-processing) -> Qgis processing plugin for image co-registration; projection and pixel alignment based on a target image, uses Arosics
+* 🟢 [dzetsaka plugin](https://github.com/nkarasiak/dzetsaka) -> classify different kind of vegetation
+* 🟢 [Coregistration-Qgis-processing](https://github.com/SMByC/Coregistration-Qgis-processing) -> Qgis processing plugin for image co-registration; projection and pixel alignment based on a target image, uses Arosics
 * [qgis-stac-plugin](https://github.com/stac-utils/qgis-stac-plugin) -> QGIS plugin for reading STAC APIs
 * [buildseg](https://github.com/deepbands/buildseg) -> a building extraction plugin of QGIS based on ONNX
-* [deep-learning-datasets-maker](https://github.com/deepbands/deep-learning-datasets-maker) -> a QGIS plugin to make datasets creation easier for raster and vector data
+* 🟡 [deep-learning-datasets-maker](https://github.com/deepbands/deep-learning-datasets-maker) -> a QGIS plugin to make datasets creation easier for raster and vector data · *Current QGIS compatibility is unclear.*
 * [Modzy-QGIS-Plugin](https://github.com/modzy/Modzy-QGIS-Plugin) -> demos Vehicle Detection model
 * [kart](https://plugins.qgis.org/plugins/kart/) -> provides modern, open source, distributed version-control for geospatial and tabular datasets
 * [Plugin for Landcover Classification](https://github.com/atishayjn/QGIS-Plugin) -> capable of implementing machine learning algorithms such as Random forest, SVM and CNN algorithms such as UNET through a simple GUI framework.
@@ -294,7 +298,7 @@ The STAC specification provides a common metadata specification, API, and catalo
 * [EO Time Series Viewer](https://eo-time-series-viewer.readthedocs.io/en/latest/) -> QGIS Plugin to visualize and label raster-based earth observation time series data
 * [Deepness](https://github.com/PUTvision/qgis-plugin-deepness) -> a remote sensing plugin that enables deep learning inference in QGIS
 * [jupyter-remote-qgis-proxy](https://github.com/sunu/jupyter-remote-qgis-proxy) -> Run QGIS inside a remote Desktop on Jupyter and open remote data sources
-* [LLMFileDescribe](https://github.com/r-wenger/LLMFileDescribe) -> QGIS plugin for AI-powered geospatial data description using local LLMs (Ollama).
+* 🟡 [LLMFileDescribe](https://github.com/r-wenger/LLMFileDescribe) -> QGIS plugin for AI-powered geospatial data description using local LLMs (Ollama). · *README and licence file disagree.*
 * [Field Boundary Tools](https://github.com/noahdfreeman/field_boundaries) -> An open-source QGIS workflow for creating agronomic field polygons from public and local vector data.
 * [AI Segmentation](https://github.com/TerraLabAI/QGIS_AI-Segmentation) -> click a building or tree on imagery to get its polygon, or name an object to extract all of them; a local mode runs SAM 2.1 on the CPU
 * [AI Agent by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Agent) -> QGIS plugin where an AI agent finds open data such as Sentinel-2, runs the analysis and builds the map from a plain-language task; runs on a hosted service, free tier available
@@ -308,7 +312,7 @@ The [Jupyter](https://jupyter.org/) Notebook is a web-based interactive computin
 * [pigeonXT](https://github.com/dennisbakhuis/pigeonXT) -> create custom image classification annotators within Jupyter notebooks
 * [jupyter-innotater](https://github.com/ideonate/jupyter-innotater) -> Inline data annotator for Jupyter notebooks
 * [jupyter-bbox-widget](https://github.com/gereleth/jupyter-bbox-widget) -> A Jupyter widget for annotating images with bounding boxes
-* [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) -> Use Mapbox GL JS to visualize data in a Python Jupyter notebook
+* 🟡 [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) -> Use Mapbox GL JS to visualize data in a Python Jupyter notebook · *Requires a Mapbox access token.*
 * [pylabel](https://github.com/pylabel-project/pylabel) -> includes an image labeling tool that runs in a Jupyter notebook that can annotate images manually or perform automatic labeling using a pre-trained model
 * [jupyterlab-s3-browser](https://github.com/IBM/jupyterlab-s3-browser) -> extension for browsing S3-compatible object storage
 * [papermill](https://github.com/nteract/papermill) -> Parameterize, execute, and analyze notebooks
@@ -321,7 +325,7 @@ The [Jupyter](https://jupyter.org/) Notebook is a web-based interactive computin
 * [cogcreator](https://github.com/mykolakozyr/cogcreator) -> Simple Cloud Optimized GeoTIFF Creator. Generates COG from GeoTIFF files.
 * [cogvalidator](https://github.com/mykolakozyr/cogvalidator) -> Simple Cloud Optimized GeoTIFF validator
 * [streamlit-image-comparison](https://github.com/fcakyon/streamlit-image-comparison) -> compare images with a slider. Used in [example-app-image-comparison](https://github.com/streamlit/example-app-image-comparison)
-* [streamlit-folium](https://github.com/randyzwitch/streamlit-folium) -> Streamlit Component for rendering Folium maps
+* 🟢 [streamlit-folium](https://github.com/randyzwitch/streamlit-folium) -> Streamlit Component for rendering Folium maps
 * [streamlit-keplergl](https://github.com/chrieke/streamlit-keplergl) -> Streamlit component for rendering kepler.gl maps
 * [streamlit-light-leaflet](https://github.com/andfanilo/streamlit-light-leaflet) -> Streamlit quick & dirty Leaflet component that sends back coordinates on map click
 * [leafmap-streamlit](https://github.com/giswqs/leafmap-streamlit) -> various examples showing how to use streamlit to: create a 3D map using Kepler.gl, create a heat map, display a GeoJSON file on a map, and add a colorbar or change the basemap on a map
@@ -350,8 +354,8 @@ The [Jupyter](https://jupyter.org/) Notebook is a web-based interactive computin
 ## Gradio
 * [gradio_folium](https://github.com/freddyaboulton/gradio_folium) -> Display Interactive Maps Created with Folium, [example](https://huggingface.co/spaces/freddyaboulton/gradio_folium)
 * [Developing interactive web apps with gradio and leafmap](https://leafmap.org/notebooks/66_gradio/)
-* [gradio_image_annotator](https://github.com/edgarGracia/gradio_image_annotator) -> annotate images with bounding boxes
+* 🟢 [gradio_image_annotator](https://github.com/edgarGracia/gradio_image_annotator) -> annotate images with bounding boxes
 
 ## Agents
-* [OlmoEarth-Agent](https://github.com/2imi9/OlmoEarth-Agent) -> Drive OlmoEarth Studio from natural-language briefs - on a local LLM, or your own cloud API.
-* [GeoFaham](https://github.com/microsoft/GeoFaham) -> Python geospatial analysis platform coordinating specialist agents for PostGIS queries, OpenStreetMap features, satellite imagery discovery and raster analysis. Paper: [GeoFaham: Domain-Specialized Multi-Agent Geospatial Analytics for Disaster Response](https://arxiv.org/abs/2611.04977)
+* 🟡 [OlmoEarth-Agent](https://github.com/2imi9/OlmoEarth-Agent) -> Drive OlmoEarth Studio from natural-language briefs - on a local LLM, or your own cloud API. · *Requires OlmoEarth Studio access and a key.*
+* 🟡 [GeoFaham](https://github.com/microsoft/GeoFaham) -> Python geospatial analysis platform coordinating specialist agents for PostGIS queries, OpenStreetMap features, satellite imagery discovery and raster analysis. Paper: [GeoFaham: Domain-Specialized Multi-Agent Geospatial Analytics for Disaster Response](https://arxiv.org/abs/2611.04977) · *Web map requires an Azure Maps key.*
